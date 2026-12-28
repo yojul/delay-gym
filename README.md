@@ -6,6 +6,14 @@ its own delays. No deep learning framework is required.
 
 > **Status:** in development. The interface may still change.
 
+## Installation
+
+```bash
+pip install delay-gym
+```
+
+Python 3.11 or later is required.
+
 ## Usage
 
 ### One agent
@@ -183,6 +191,9 @@ uv run ruff format --check
 `tests/reference.py` is a direct implementation of the rules above, independent of the wrappers.
 `tests/test_theory.py` checks on it when different divisions of the same total delay are equivalent.
 `tests/test_wrappers.py` checks that the wrappers give the same results as this reference.
+
+To release a version, update it in `pyproject.toml`, run `uv lock`, commit, then push the matching tag,
+for example `v0.1.0`. GitHub Actions tests, builds and publishes it to PyPI.
 
 ## License
 
